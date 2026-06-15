@@ -1,0 +1,343 @@
+Function in python:-
+ 
+# 1. Check whether a number is positive, negative, or zero
+def check_number(num):
+    if num > 0:
+        return "Positive"
+    elif num < 0:
+        return "Negative"
+    else:
+        return "Zero"
+
+
+# 2. Check whether a number is even or odd
+def check_even_odd(num):
+    if num % 2 == 0:
+        return "Even"
+    else:
+        return "Odd"
+
+
+# 3. Return the greater of two numbers
+def greater_number(a, b):
+    if a > b:
+        return a
+    else:
+        return b
+
+
+# 4. Check voting eligibility
+def is_eligible_to_vote(age):
+    return age >= 18
+
+
+# 5. Check whether a number is divisible by 5
+def is_divisible_by_5(num):
+    return num % 5 == 0
+
+
+# 6. Check whether a year is a leap year
+def is_leap_year(year):
+    if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+        return True
+    return False
+
+
+# 7. Check whether a character is a vowel or consonant
+def check_vowel_consonant(ch):
+    vowels = "aeiouAEIOU"
+    if ch in vowels:
+        return "Vowel"
+    else:
+        return "Consonant"
+
+
+# 8. Find the largest among three numbers
+def largest_of_three(a, b, c):
+    return max(a, b, c)
+
+
+# 9. Calculate the sum of numbers from 1 to 100
+def sum_1_to_100():
+    return sum(range(1, 101))
+
+
+# 10. Print multiplication table of a given number
+def multiplication_table(num):
+    for i in range(1, 11):
+        print(f"{num} x {i} = {num * i}")
+
+
+# 11. Calculate and return the square of a number
+def square(num):
+    return num * num
+
+
+# 12. Calculate factorial using a loop
+def factorial(n):
+    fact = 1
+    for i in range(1, n + 1):
+        fact *= i
+    return fact
+
+
+# 13. Check whether a number is prime
+def is_prime(num):
+    if num <= 1:
+        return False
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            return False
+    return True
+
+
+# 14. Calculate the sum of digits of a number
+def sum_of_digits(num):
+    total = 0
+    while num > 0:
+        total += num % 10
+        num //= 10
+    return total
+
+
+# 15. Return the sum of all numbers from 1 to n
+def sum_to_n(n):
+    return sum(range(1, n + 1))
+
+
+List in Python:-
+
+    # 1. Create a list of 10 numbers and print all the elements
+numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+for num in numbers:
+    print(num)
+
+
+# 2. Find the largest element in a list
+numbers = [12, 45, 7, 89, 34]
+
+largest = numbers[0]
+
+for num in numbers:
+    if num > largest:
+        largest = num
+
+print("Largest element:", largest)
+
+
+# 3. Find the smallest element in a list
+numbers = [12, 45, 7, 89, 34]
+
+smallest = numbers[0]
+
+for num in numbers:
+    if num < smallest:
+        smallest = num
+
+print("Smallest element:", smallest)
+
+
+# 4. Calculate the sum of all elements in a list
+numbers = [10, 20, 30, 40, 50]
+
+total = 0
+
+for num in numbers:
+    total += num
+
+print("Sum:", total)
+
+
+# 5. Calculate the average of all elements in a list
+numbers = [10, 20, 30, 40, 50]
+
+total = sum(numbers)
+average = total / len(numbers)
+
+print("Average:", average)  
+
+
+# 6. Count how many even numbers are present in a list
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+
+count = 0
+
+for num in numbers:
+    if num % 2 == 0:
+        count += 1
+
+print("Number of even elements:", count)
+
+
+# 7. Create a new list containing only odd numbers
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+odd_numbers = []
+
+for num in numbers:
+    if num % 2 != 0:
+        odd_numbers.append(num)
+
+print("Odd numbers:", odd_numbers)
+
+
+# 8. Find whether a given element exists in a list
+numbers = [10, 20, 30, 40, 50]
+
+element = 30
+
+if element in numbers:
+    print("Element found")
+else:
+    print("Element not found")
+
+
+
+# 9. Reverse a list without using built-in reverse functions
+numbers = [1, 2, 3, 4, 5]
+
+reversed_list = []
+
+for i in range(len(numbers) - 1, -1, -1):
+    reversed_list.append(numbers[i])
+
+print("Original List:", numbers)
+print("Reversed List:", reversed_list)
+
+
+
+# 10. Find the second largest element in a list
+numbers = [12, 45, 7, 89, 34]
+
+largest = second_largest = float('-inf')
+
+for num in numbers:
+    if num > largest:
+        second_largest = largest
+        largest = num
+    elif num > second_largest and num != largest:
+        second_largest = num
+
+print("Second Largest Element:", second_largest)
+
+
+Python Dictionaries:-
+
+#1. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Pune"
+}
+
+print(student)
+
+
+#2. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Pune"
+}
+
+for key in student.keys
+
+
+
+#3. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+for value in student.values():
+    print(value)
+
+
+#4. student = {
+    "name": "Rahul",
+    "age": 20
+}
+
+student["city"] = "Mumbai"
+
+print(student)
+
+
+#5. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+student["age"] = 21
+
+print(student)
+
+
+#6. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+key = "age"
+
+if key in student:
+    print("Key exists")
+else:
+    print("Key does not exist")
+
+
+#7. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+del student["city"]
+
+print(student)
+
+
+
+#8. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+count = len(student)
+
+print("Total key-value pairs:", count)
+
+
+
+#9. student = {
+    "name": "Rahul",
+    "age": 20,
+    "city": "Mumbai"
+}
+
+for key, value in student.items():
+    print(key, ":", value)
+
+
+#10. marks = {
+    "Rahul": 85,
+    "Priya": 92,
+    "Amit": 78,
+    "Neha": 95
+}
+
+highest_student = max(marks, key=marks.get)
+
+print("Student with highest marks:", highest_student)
+print("Marks:", marks[highest_student])
+
+
+
+
+
+
+
+
